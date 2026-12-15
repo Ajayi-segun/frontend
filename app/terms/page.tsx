@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function Terms(){return <main className="mx-auto min-h-screen max-w-3xl px-6 py-16"><Link href="/" className="font-bold">FOODBIZ AI</Link><h1 className="mt-12 text-5xl font-bold">Terms of service</h1><p className="mt-6 leading-8 text-slate-600">Draft terms must be reviewed by a qualified UK legal professional before launch. AI and nutritional outputs are decision-support estimates and must not replace professional, legal or safety advice.</p></main>}

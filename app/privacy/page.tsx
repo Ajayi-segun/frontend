@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function Privacy(){return <main className="mx-auto min-h-screen max-w-3xl px-6 py-16"><Link href="/" className="font-bold">FOODBIZ AI</Link><h1 className="mt-12 text-5xl font-bold">Privacy policy</h1><p className="mt-6 leading-8 text-slate-600">FOODBIZ AI separates business records by tenant. Production data is processed according to the configured hosting, database and model-provider agreements. Complete the legal review and publish the final controller, retention and processor details before commercial launch.</p></main>}
